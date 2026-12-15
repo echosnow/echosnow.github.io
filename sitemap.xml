@@ -1,129 +1,24 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  
-  <url>
-    <loc>https://echosnow.github.io/2026/08/02/%E4%B8%80%E5%BC%A0%E7%85%A7%E7%89%87%E5%BC%95%E8%B5%B7%E7%9A%84%E9%81%90%E6%80%9D/</loc>
-    
-    <lastmod>2026-08-02</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://echosnow.github.io/about/index.html</loc>
-    
-    <lastmod>2026-07-24</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://echosnow.github.io/categories-project/index.html</loc>
-    
-    <lastmod>2026-07-24</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://echosnow.github.io/categories-article/index.html</loc>
-    
-    <lastmod>2026-07-24</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://echosnow.github.io/tags/index.html</loc>
-    
-    <lastmod>2026-07-24</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://echosnow.github.io/2026/07/24/%E6%88%91%E7%9A%84%E9%A1%B9%E7%9B%AE/</loc>
-    
-    <lastmod>2026-07-23</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://echosnow.github.io/2026/01/19/hello-world/</loc>
-    
-    <lastmod>2026-01-18</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://echosnow.github.io/2025/11/16/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0/</loc>
-    
-    <lastmod>2025-11-16</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-
-  <url>
-    <loc>https://echosnow.github.io/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  
-  <url>
-    <loc>https://echosnow.github.io/tags/hello/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://echosnow.github.io/tags/%E6%9D%82%E8%B0%88/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://echosnow.github.io/tags/markdown%E8%AF%AD%E6%B3%95/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://echosnow.github.io/tags/project/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-
-  
-  <url>
-    <loc>https://echosnow.github.io/categories/article/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://echosnow.github.io/categories/project/</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-</urlset>
+<?xml version="1.0" encoding="utf-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://echosnow.github.io/</loc></url>
+<url><loc>https://echosnow.github.io/about/</loc></url>
+<url><loc>https://echosnow.github.io/archives/</loc></url>
+<url><loc>https://echosnow.github.io/categories/</loc></url>
+<url><loc>https://echosnow.github.io/categories-article/</loc></url>
+<url><loc>https://echosnow.github.io/categories-project/</loc></url>
+<url><loc>https://echosnow.github.io/tags/</loc></url>
+<url><loc>https://echosnow.github.io/archives/2025/</loc></url>
+<url><loc>https://echosnow.github.io/archives/2026/</loc></url>
+<url><loc>https://echosnow.github.io/categories/article/</loc></url>
+<url><loc>https://echosnow.github.io/categories/project/</loc></url>
+<url><loc>https://echosnow.github.io/tags/hello/</loc></url>
+<url><loc>https://echosnow.github.io/tags/markdown%E8%AF%AD%E6%B3%95/</loc></url>
+<url><loc>https://echosnow.github.io/tags/project/</loc></url>
+<url><loc>https://echosnow.github.io/tags/%E6%9D%82%E8%B0%88/</loc></url>
+<url><loc>https://echosnow.github.io/archives/2025/11/</loc></url>
+<url><loc>https://echosnow.github.io/archives/2026/01/</loc></url>
+<url><loc>https://echosnow.github.io/archives/2026/07/</loc></url>
+<url><loc>https://echosnow.github.io/archives/2026/08/</loc></url>
+<url><loc>https://echosnow.github.io/2025/11/16/%E6%88%91%E7%9A%84%E7%AC%AC%E4%B8%80%E7%AF%87%E6%96%87%E7%AB%A0/</loc></url>
+<url><loc>https://echosnow.github.io/2026/01/19/hello-world/</loc></url>
+<url><loc>https://echosnow.github.io/2026/07/24/%E6%88%91%E7%9A%84%E9%A1%B9%E7%9B%AE/</loc></url>
+<url><loc>https://echosnow.github.io/2026/08/02/%E4%B8%80%E5%BC%A0%E7%85%A7%E7%89%87%E5%BC%95%E8%B5%B7%E7%9A%84%E9%81%90%E6%80%9D/</loc></url></urlset>
