@@ -4,6 +4,7 @@ https://echosnow.github.io/archives/
 https://echosnow.github.io/categories/
 https://echosnow.github.io/categories-article/
 https://echosnow.github.io/categories-project/
+https://echosnow.github.io/lab/
 https://echosnow.github.io/tags/
 https://echosnow.github.io/archives/2025/
 https://echosnow.github.io/archives/2026/
