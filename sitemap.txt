@@ -10,6 +10,7 @@ https://echosnow.github.io/archives/2025/
 https://echosnow.github.io/archives/2026/
 https://echosnow.github.io/categories/article/
 https://echosnow.github.io/categories/project/
+https://echosnow.github.io/lab/games/
 https://echosnow.github.io/tags/hello/
 https://echosnow.github.io/tags/markdown%E8%AF%AD%E6%B3%95/
 https://echosnow.github.io/tags/project/
