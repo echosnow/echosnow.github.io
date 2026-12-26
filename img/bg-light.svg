@@ -1,0 +1,6 @@
+<!-- Avicii by Giorgio136, https://commons.wikimedia.org/wiki/File:Avicii_-_Logo.svg
+     Match the logo placement in the 1920 x 1080 dark background. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <rect width="1920" height="1080" fill="#fff"/>
+  <path transform="translate(525 294) scale(1.37)" d="M349.88473 60.134257v260.530974L610.41571 60.134257Zm-59.76946 260.531474V60.134759L29.58429 320.665731Z"/>
+</svg>
